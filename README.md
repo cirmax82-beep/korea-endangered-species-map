@@ -1,5 +1,7 @@
 # 멸종위기종 종합관리 · 시민 분포지도
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=korea-endangered-species)
+
 국내 **멸종위기 야생생물 282종**이 어디에 사는지, 시민 관찰(집단지성)과 기관 기록을 합쳐 **시·군·구 단위**와 **약 250m 격자 열지도**로 보여 주는 공개 지도입니다. [교란생물 종합관리](https://invasive.biogrideia.com/)와 같은 방식으로 만들었습니다.
 
 - **공개 지도**: https://endangered.biogrideia.com/
